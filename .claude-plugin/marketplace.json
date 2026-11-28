@@ -422,11 +422,13 @@
     {
       "name": "aurora-smart-home",
       "source": {
-        "source": "github",
-        "repo": "tonylofgren/aurora-smart-home"
+        "source": "git-subdir",
+        "url": "https://github.com/tonylofgren/aurora-smart-home.git",
+        "path": ".",
+        "ref": "main"
       },
-      "description": "Complete smart home skills: Home Assistant, ESPHome, Node-RED, custom integrations, dashboards, hardware designs. 112 stars. Covers ESP32 firmware, automations, Lovelace UI, fabrication-ready hardware.",
-      "version": "1.0.0",
+      "description": "Upstream smart-home skill bundle for Home Assistant, ESPHome, Node-RED, API catalog and dashboard design, plus its command files.",
+      "version": "1.20.0",
       "author": {
         "name": "tonylofgren"
       },
@@ -442,7 +444,19 @@
         "dashboard"
       ],
       "homepage": "https://github.com/tonylofgren/aurora-smart-home",
-      "license": "MIT"
+      "license": "MIT",
+      "strict": false,
+      "skills": [
+        "./home-assistant",
+        "./esphome",
+        "./ha-integration-dev",
+        "./node-red",
+        "./api-catalog",
+        "./ha-dashboard-design"
+      ],
+      "commands": [
+        "./commands"
+      ]
     },
     {
       "name": "academic-research-skills",
