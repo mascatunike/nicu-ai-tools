@@ -54,6 +54,7 @@ The original source copies remain under `skills/`; the installable plugin copies
 ## Skill-only upstream bundles
 
 - `home-lab-developer-tools` installs the 22 upstream skills from the `skills/` directory. It does **not** install the upstream MCP server or its 55 MCP tools. Its upstream license is CC-BY-NC-ND-4.0.
+- `aurora-smart-home` installs six upstream skill directories and the upstream `commands/` directory from the repository root.
 - `claude-red` installs 79 skills from the upstream `Skills/` directory. Use only for systems and environments you are authorized to assess. Review individual skills and their tool requirements before use.
 
 Other upstream entries are complete plugin repositories with their own plugin metadata. Upstream code remains controlled by its maintainers and retains its own license.
