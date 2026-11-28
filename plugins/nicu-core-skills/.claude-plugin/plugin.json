@@ -1,0 +1,17 @@
+{
+  "name": "nicu-core-skills",
+  "displayName": "Nicu Core Engineering Skills",
+  "version": "1.0.0",
+  "description": "Local practical skills for web maintenance, automotive diagnostics, and electronics engineering.",
+  "author": {
+    "name": "mascatunike"
+  },
+  "license": "MIT",
+  "keywords": [
+    "web-maintenance",
+    "automotive-diagnostics",
+    "electronics",
+    "engineering",
+    "debugging"
+  ]
+}
