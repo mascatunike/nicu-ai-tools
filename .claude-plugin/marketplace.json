@@ -333,41 +333,14 @@
       "license": "MIT"
     },
     {
-      "name": "firmware-skills",
-      "source": {
-        "source": "github",
-        "repo": "budenga/firmware-skills"
-      },
-      "description": "Comprehensive embedded firmware skills: STM32, ESP32, PIC/dsPIC33, Zephyr RTOS, FreeRTOS, embedded Linux (Raspberry Pi, Torizon). Includes 6 agents: firmware-reviewer, crash-analyst, test-writer, datasheet-researcher, architecture-reviewer, linux-bringup-debugger. PlatformIO + Arduino + ESP-IDF support.",
-      "version": "1.0.0",
-      "author": {
-        "name": "budenga"
-      },
-      "category": "development",
-      "keywords": [
-        "firmware",
-        "embedded",
-        "stm32",
-        "esp32",
-        "pic",
-        "dsPIC33",
-        "zephyr",
-        "freertos",
-        "raspberry-pi",
-        "platformio",
-        "embedded-linux",
-        "torizon"
-      ],
-      "homepage": "https://github.com/budenga/firmware-skills",
-      "license": "MIT"
-    },
-    {
       "name": "home-lab-developer-tools",
       "source": {
-        "source": "github",
-        "repo": "TMHSDigital/Home-Lab-Developer-Tools"
+        "source": "git-subdir",
+        "url": "https://github.com/TMHSDigital/Home-Lab-Developer-Tools.git",
+        "path": "skills",
+        "ref": "main"
       },
-      "description": "22 skills + 55 MCP tools for Raspberry Pi home lab: Docker Compose, monitoring (Prometheus/Grafana), DNS (AdGuard), reverse proxy (NPM), backups (Restic), SSH, Ansible, security hardening, logs, notifications, OS updates, certificates, multi-node, storage, troubleshooting. Includes MCP server for live SSH access to Pi.",
+      "description": "Installable skill bundle (22 skills) for Raspberry Pi and home-lab operations: Docker Compose, monitoring, DNS, reverse proxies, backups, SSH, Ansible, security, storage and troubleshooting. The upstream MCP server is not bundled by this skills-only entry.",
       "version": "0.24.0",
       "author": {
         "name": "TMHSDigital"
@@ -390,7 +363,32 @@
         "multi-node"
       ],
       "homepage": "https://github.com/TMHSDigital/Home-Lab-Developer-Tools",
-      "license": "CC-BY-NC-ND-4.0"
+      "license": "CC-BY-NC-ND-4.0",
+      "strict": false,
+      "skills": [
+        "./alerting-rules",
+        "./ansible-workflows",
+        "./backup-recovery",
+        "./certificate-management",
+        "./disaster-recovery",
+        "./dns-management",
+        "./docker-compose-stacks",
+        "./grafana-dashboards",
+        "./log-analysis",
+        "./multi-node-management",
+        "./network-configuration",
+        "./notification-workflows",
+        "./os-update-management",
+        "./performance-tuning",
+        "./pi-system-management",
+        "./reverse-proxy-management",
+        "./secrets-management",
+        "./security-hardening",
+        "./service-monitoring",
+        "./ssh-management",
+        "./storage-management",
+        "./troubleshooting"
+      ]
     },
     {
       "name": "kicad-happy",
@@ -422,38 +420,15 @@
       "license": "MIT"
     },
     {
-      "name": "opendbc",
-      "source": {
-        "source": "github",
-        "repo": "commaai/opendbc"
-      },
-      "description": "Automotive CAN bus database: 3.6k stars. Python API for car control (steering, gas, brakes), DBC file repository for 300+ car models, CAN message parsing/building, safety firmware for panda hardware. Used by openpilot. Ideal for automotive reverse engineering, diagnostics, car data extraction.",
-      "version": "1.0.0",
-      "author": {
-        "name": "commaai"
-      },
-      "category": "automotive",
-      "keywords": [
-        "automotive",
-        "can-bus",
-        "dbc",
-        "reverse-engineering",
-        "car-control",
-        "openpilot",
-        "panda",
-        "vehicle-data"
-      ],
-      "homepage": "https://github.com/commaai/opendbc",
-      "license": "MIT"
-    },
-    {
       "name": "aurora-smart-home",
       "source": {
-        "source": "github",
-        "repo": "tonylofgren/aurora-smart-home"
+        "source": "git-subdir",
+        "url": "https://github.com/tonylofgren/aurora-smart-home.git",
+        "path": ".",
+        "ref": "main"
       },
-      "description": "Complete smart home skills: Home Assistant, ESPHome, Node-RED, custom integrations, dashboards, hardware designs. 112 stars. Covers ESP32 firmware, automations, Lovelace UI, fabrication-ready hardware.",
-      "version": "1.0.0",
+      "description": "Upstream smart-home skill bundle for Home Assistant, ESPHome, Node-RED, API catalog and dashboard design, plus its command files.",
+      "version": "1.20.0",
       "author": {
         "name": "tonylofgren"
       },
@@ -469,7 +444,19 @@
         "dashboard"
       ],
       "homepage": "https://github.com/tonylofgren/aurora-smart-home",
-      "license": "MIT"
+      "license": "MIT",
+      "strict": false,
+      "skills": [
+        "./home-assistant",
+        "./esphome",
+        "./ha-integration-dev",
+        "./node-red",
+        "./api-catalog",
+        "./ha-dashboard-design"
+      ],
+      "commands": [
+        "./commands"
+      ]
     },
     {
       "name": "academic-research-skills",
@@ -497,35 +484,14 @@
       "license": "CC-BY-NC-4.0"
     },
     {
-      "name": "claude-trading-skills",
-      "source": {
-        "source": "github",
-        "repo": "tradermonty/claude-trading-skills"
-      },
-      "description": "Structured trading workflows: market regime analysis, portfolio review, swing trading, risk management, trade journaling, backtesting. Workflow patterns adaptable to clinical protocols.",
-      "version": "1.0.0",
-      "author": {
-        "name": "tradermonty"
-      },
-      "category": "finance",
-      "keywords": [
-        "trading",
-        "portfolio",
-        "risk-management",
-        "backtesting",
-        "market-analysis",
-        "workflow"
-      ],
-      "homepage": "https://github.com/tradermonty/claude-trading-skills",
-      "license": "MIT"
-    },
-    {
       "name": "claude-red",
       "source": {
-        "source": "github",
-        "repo": "SnailSploit/Claude-Red"
+        "source": "git-subdir",
+        "url": "https://github.com/SnailSploit/Claude-Red.git",
+        "path": "Skills",
+        "ref": "main"
       },
-      "description": "100+ offensive security skills: SQLi, XSS, SSRF, RCE, Active Directory, EDR evasion, exploit development, wireless, cloud, mobile, IoT, supply chain. For authorized security testing of medical devices/IoT.",
+      "description": "Installable bundle of 79 offensive-security skills for authorized security assessment only. Review each skill and upstream documentation before enabling; no MCP server or external tooling is bundled.",
       "version": "1.0.0",
       "author": {
         "name": "SnailSploit"
@@ -542,30 +508,89 @@
         "medical-device-security"
       ],
       "homepage": "https://github.com/SnailSploit/Claude-Red",
-      "license": "MIT"
-    },
-    {
-      "name": "awesome-claude-skills",
-      "source": {
-        "source": "github",
-        "repo": "ComposioHQ/awesome-claude-skills"
-      },
-      "description": "Curated list of 1000+ production-ready Claude skills across all domains. Includes document processing, development tools, data analysis, business, creative, productivity, security, and 78 SaaS app automations via Composio MCP.",
-      "version": "1.0.0",
-      "author": {
-        "name": "ComposioHQ"
-      },
-      "category": "reference",
-      "keywords": [
-        "awesome-list",
-        "skill-catalog",
-        "mcp",
-        "composio",
-        "app-automation",
-        "reference"
-      ],
-      "homepage": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "license": "Apache-2.0"
+      "license": "MIT",
+      "strict": false,
+      "skills": [
+        "./active-directory/offensive-active-directory",
+        "./active-directory/offensive-netexec",
+        "./ai/offensive-ai-security",
+        "./api/offensive-api-abuse",
+        "./api/offensive-api-security",
+        "./auth/offensive-jwt",
+        "./auth/offensive-oauth",
+        "./cicd/offensive-cicd-pipeline",
+        "./cicd/offensive-cicd-secrets",
+        "./cloud/offensive-cloud",
+        "./container/offensive-container-escape",
+        "./container/offensive-k8s-attacks",
+        "./crypto/offensive-crypto-attacks",
+        "./crypto/offensive-tls-attacks",
+        "./exploit-dev/offensive-basic-exploitation",
+        "./exploit-dev/offensive-crash-analysis",
+        "./exploit-dev/offensive-exploit-dev-course",
+        "./exploit-dev/offensive-exploit-development",
+        "./exploit-dev/offensive-mitigations",
+        "./exploit-dev/offensive-toctou",
+        "./forensics/offensive-anti-forensics",
+        "./forensics/offensive-c2-frameworks",
+        "./fuzzing/offensive-bug-identification",
+        "./fuzzing/offensive-fuzzing",
+        "./fuzzing/offensive-fuzzing-course",
+        "./fuzzing/offensive-vuln-classes",
+        "./infrastructure/offensive-advanced-redteam",
+        "./infrastructure/offensive-edr-evasion",
+        "./infrastructure/offensive-initial-access",
+        "./infrastructure/offensive-keylogger-arch",
+        "./infrastructure/offensive-shellcode",
+        "./infrastructure/offensive-windows-boundaries",
+        "./infrastructure/offensive-windows-mitigations",
+        "./iot/offensive-iot",
+        "./mobile/offensive-mobile",
+        "./network/offensive-network-attacks",
+        "./post-exploitation/offensive-data-exfiltration",
+        "./post-exploitation/offensive-lateral-movement",
+        "./post-exploitation/offensive-persistence",
+        "./privesc/offensive-linux-privesc",
+        "./privesc/offensive-windows-privesc",
+        "./recon/offensive-osint",
+        "./recon/offensive-osint-methodology",
+        "./social-engineering/offensive-phishing",
+        "./social-engineering/offensive-social-engineering",
+        "./supply-chain/offensive-dependency-confusion",
+        "./supply-chain/offensive-supply-chain",
+        "./utility/offensive-fast-checking",
+        "./utility/offensive-reporting",
+        "./web/offensive-business-logic",
+        "./web/offensive-deserialization",
+        "./web/offensive-file-upload",
+        "./web/offensive-graphql",
+        "./web/offensive-idor",
+        "./web/offensive-open-redirect",
+        "./web/offensive-parameter-pollution",
+        "./web/offensive-race-condition",
+        "./web/offensive-rce",
+        "./web/offensive-request-smuggling",
+        "./web/offensive-sqli",
+        "./web/offensive-ssrf",
+        "./web/offensive-ssti",
+        "./web/offensive-waf-bypass",
+        "./web/offensive-xss",
+        "./web/offensive-xxe",
+        "./wireless/offensive-bluetooth-ble",
+        "./wireless/offensive-bluetooth-classic",
+        "./wireless/offensive-deauth-disassoc",
+        "./wireless/offensive-evil-twin",
+        "./wireless/offensive-krack-fragattacks",
+        "./wireless/offensive-lorawan-sub-ghz",
+        "./wireless/offensive-wifi",
+        "./wireless/offensive-wifi-recon",
+        "./wireless/offensive-wpa-enterprise",
+        "./wireless/offensive-wpa2-psk",
+        "./wireless/offensive-wpa3-sae",
+        "./wireless/offensive-wps",
+        "./wireless/offensive-z-wave",
+        "./wireless/offensive-zigbee-thread-matter"
+      ]
     },
     {
       "name": "reverse-engineering",
@@ -641,6 +666,23 @@
       ],
       "homepage": "https://github.com/1llu50ry/Decompile",
       "license": "MIT"
+    },
+    {
+      "name": "nicu-core-skills",
+      "source": "./plugins/nicu-core-skills",
+      "description": "Original local skills for website maintenance, automotive diagnostics, and electronics engineering.",
+      "version": "1.0.0",
+      "author": {
+        "name": "mascatunike"
+      },
+      "category": "development",
+      "keywords": [
+        "web-maintenance",
+        "automotive-diagnostics",
+        "electronics",
+        "engineering",
+        "embedded"
+      ]
     }
   ]
 }
