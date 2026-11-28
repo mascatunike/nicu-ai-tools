@@ -105,11 +105,11 @@ def main() -> None:
                 skills = plugin.get("skills")
                 if not isinstance(skills, list) or not skills:
                     fail(f"{label} git-subdir skill bundle requires a non-empty skills array")
-                if len(skills) != len(set(skills)):
-                    fail(f"{label} contains duplicate skill paths")
                 for skill in skills:
                     if not isinstance(skill, str) or not skill.startswith("./") or ".." in Path(skill).parts:
                         fail(f"{label} contains an unsafe skill path: {skill!r}")
+                if len(skills) != len(set(skills)):
+                    fail(f"{label} contains duplicate skill paths")
             else:
                 fail(f"{label} has unsupported source type: {kind!r}")
         else:
@@ -128,7 +128,22 @@ def main() -> None:
         if source.read_bytes() != packaged.read_bytes():
             fail(f"Packaged skill is out of sync: {skill_name}")
 
-    print(f"OK: marketplace JSON, {len(plugins)} unique plugin entries, local manifests, and core skills validated.")
+    # Keep copy/paste install commands synchronized with the actual marketplace.
+    readme = ROOT / "README.md"
+    if not readme.is_file():
+        fail("Missing README.md")
+    commands = re.findall(
+        rf"/plugin install ([a-z0-9-]+)@{re.escape(data['name'])}",
+        readme.read_text(encoding="utf-8"),
+    )
+    if len(commands) != len(set(commands)):
+        fail("README.md contains duplicate plugin install commands")
+    if set(commands) != seen:
+        missing = sorted(seen - set(commands))
+        stale = sorted(set(commands) - seen)
+        fail(f"README install commands are out of sync (missing={missing}, stale={stale})")
+
+    print(f"OK: marketplace JSON, {len(plugins)} unique plugin entries, README commands, local manifests, and core skills validated.")
 
 
 if __name__ == "__main__":
