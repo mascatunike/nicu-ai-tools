@@ -100,16 +100,22 @@ def main() -> None:
                 for key in ("url", "path", "ref"):
                     if not source.get(key):
                         fail(f"{label} git-subdir source requires {key}")
-                if plugin.get("strict") is not False:
-                    fail(f"{label} skill bundle must set strict:false")
+                # A git-subdir source can point either to a complete Claude plugin
+                # (with its own .claude-plugin/plugin.json) or to a skill-only bundle.
+                # Apply the strict/skills rules only when the marketplace entry explicitly
+                # declares skill paths; full plugins may instead provide hooks, MCP config,
+                # commands, agents, or skills through their own plugin manifest.
                 skills = plugin.get("skills")
-                if not isinstance(skills, list) or not skills:
-                    fail(f"{label} git-subdir skill bundle requires a non-empty skills array")
-                for skill in skills:
-                    if not isinstance(skill, str) or not skill.startswith("./") or ".." in Path(skill).parts:
-                        fail(f"{label} contains an unsafe skill path: {skill!r}")
-                if len(skills) != len(set(skills)):
-                    fail(f"{label} contains duplicate skill paths")
+                if skills is not None:
+                    if plugin.get("strict") is not False:
+                        fail(f"{label} skill bundle must set strict:false")
+                    if not isinstance(skills, list) or not skills:
+                        fail(f"{label} git-subdir skill bundle requires a non-empty skills array")
+                    for skill in skills:
+                        if not isinstance(skill, str) or not skill.startswith("./") or ".." in Path(skill).parts:
+                            fail(f"{label} contains an unsafe skill path: {skill!r}")
+                    if len(skills) != len(set(skills)):
+                        fail(f"{label} contains duplicate skill paths")
             else:
                 fail(f"{label} has unsupported source type: {kind!r}")
         else:
