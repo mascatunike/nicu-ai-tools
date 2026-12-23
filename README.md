@@ -41,6 +41,26 @@ Install any plugin by name:
 /plugin install nicu-core-skills@nicu-ai-tools
 ```
 
+## Additional upstream plugins
+
+The marketplace also includes:
+
+- `claude-mem` — persistent memory across sessions. It runs hooks and a local worker; review its telemetry, auto-update and data-retention settings before enabling.
+- `playwright` — Microsoft browser automation through the official Anthropic Playwright MCP plugin. Requires Node.js and browser setup.
+- `frontend-design` — Anthropic's frontend design skill for distinctive UI implementation.
+- `humanizer` — writing-editing skill that reduces common AI-style patterns; it does not guarantee human authorship or detector evasion.
+
+Install them with:
+
+```text
+/plugin install claude-mem@nicu-ai-tools
+/plugin install playwright@nicu-ai-tools
+/plugin install frontend-design@nicu-ai-tools
+/plugin install humanizer@nicu-ai-tools
+```
+
+Image understanding is not a separate plugin: it depends on the selected model supporting image input (vision). Attach an image in a conversation and ask Claude to inspect it; a text-only model cannot gain vision capability from a skill.
+
 ## Local core skills
 
 The `nicu-core-skills` plugin bundles three original skills:

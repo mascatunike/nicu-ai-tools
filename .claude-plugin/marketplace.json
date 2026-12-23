@@ -683,6 +683,95 @@
         "engineering",
         "embedded"
       ]
+    },
+    {
+      "name": "claude-mem",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/thedotmack/claude-mem.git",
+        "path": "plugin",
+        "ref": "main"
+      },
+      "description": "Persistent cross-session memory for Claude Code. Runs local hooks and a background worker; review telemetry, auto-update and local data settings before enabling.",
+      "version": "17.15.0",
+      "author": {
+        "name": "Alex Newman"
+      },
+      "category": "productivity",
+      "keywords": [
+        "memory",
+        "persistent-context",
+        "sessions",
+        "hooks"
+      ],
+      "homepage": "https://github.com/thedotmack/claude-mem",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "playwright",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "external_plugins/playwright",
+        "ref": "main"
+      },
+      "description": "Microsoft Playwright browser automation through MCP: inspect pages, interact with controls, capture screenshots and run browser workflows. Requires Node.js and browser setup.",
+      "author": {
+        "name": "Microsoft"
+      },
+      "category": "development",
+      "keywords": [
+        "playwright",
+        "browser-automation",
+        "mcp",
+        "e2e",
+        "testing"
+      ],
+      "homepage": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "frontend-design",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/frontend-design",
+        "ref": "main"
+      },
+      "description": "Anthropic frontend design skill for distinctive, production-grade UI implementation, visual direction, typography and layout.",
+      "version": "1.1.1",
+      "author": {
+        "name": "Anthropic"
+      },
+      "category": "design",
+      "keywords": [
+        "frontend",
+        "ui",
+        "ux",
+        "visual-design",
+        "web"
+      ],
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design"
+    },
+    {
+      "name": "humanizer",
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer"
+      },
+      "description": "Agent skill for revising text to reduce common signs of AI-generated writing. Use as an editing aid, not as a guarantee of human authorship or detector evasion.",
+      "author": {
+        "name": "blader"
+      },
+      "category": "writing",
+      "keywords": [
+        "writing",
+        "editing",
+        "style",
+        "humanizer"
+      ],
+      "homepage": "https://github.com/blader/humanizer",
+      "license": "MIT"
     }
   ]
 }
