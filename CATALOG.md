@@ -21,6 +21,17 @@ This file separates **installable Claude Code plugins** from useful repositories
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | `academic-research-skills` | Upstream research skills plugin; CC-BY-NC-4.0 |
 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | `claude-red` | 79 skill directories from upstream `Skills/`; authorized security testing only |
 
+## Recently added upstream plugins
+
+| Project | Marketplace entry | What is actually installed |
+|---|---|---|
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | `claude-mem` | Upstream plugin with hooks and a local background worker; review telemetry and auto-update settings |
+| [Microsoft Playwright](https://github.com/microsoft/playwright) via [Anthropic's official plugin source](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/playwright) | `playwright` | Official Anthropic marketplace wrapper for Microsoft Playwright MCP browser automation |
+| [Anthropic frontend-design](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design) | `frontend-design` | Official Anthropic frontend design plugin |
+| [blader/humanizer](https://github.com/blader/humanizer) | `humanizer` | Upstream writing-editing skill; not a guarantee of human authorship or detector evasion |
+
+Image reading is a model capability, not a plugin. The selected model must accept image input (vision); a skill cannot add vision support to a text-only model.
+
 ## Reference repositories (not installable marketplace plugins)
 
 These are useful source projects, catalogs or libraries. They remain listed here so their value is not lost, but they are intentionally **not** exposed as install commands.
